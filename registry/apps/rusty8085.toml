@@ -4,7 +4,7 @@ description = "Rust-based 8085 microprocessor simulator with an interactive inte
 category = "productivity"
 icon = "https://raw.githubusercontent.com/NilotpalBaruah42/Rusty8085/HEAD/src-tauri/icons/128x128@2x.png"
 gui = true
-keywords = ["8085", "microprocessor", "simulator", "emulator", "assembly", "trainer"]
+keywords = ["8085", "microprocessor", "simulator", "emulator", "assembly", "trainer", "windows"]
 
 [install.windows]
 type = "exe"
