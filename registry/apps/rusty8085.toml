@@ -7,6 +7,6 @@ gui = true
 keywords = ["8085", "microprocessor", "simulator", "emulator", "assembly", "trainer", "windows"]
 
 [install.windows]
-type = "exe"
-asset_pattern = "Rusty8085-*-windows-x64-setup.exe"
+type = "binary"
+asset_pattern = "Rusty8085-*-windows-x64-portable.exe"
 arches = ["x86_64"]
