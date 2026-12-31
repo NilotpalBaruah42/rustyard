@@ -1072,6 +1072,15 @@ aliases = ["Windows Clipboard", "Win+V", "TextInputHost"]
 os = ["windows"]
 
 [[incumbent]]
+id = "windows-notepad"
+name = "Windows Notepad"
+maker = "Microsoft"
+aliases = ["Windows Notepad", "Microsoft Notepad", "notepad.exe"]
+commands = ["notepad"]
+apps = ["Notepad"]
+os = ["windows"]
+
+[[incumbent]]
 id = "ditto"
 name = "Ditto"
 aliases = ["Ditto Clipboard Manager"]
