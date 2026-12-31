@@ -5,7 +5,6 @@ category = "utilities"
 icon = "https://raw.githubusercontent.com/NilotpalBaruah42/FilePool/main/src-tauri/icons/icon.png"
 binaries = ["filepool"]
 gui = true
-good_to_know = ["ready-made-parts"]
 
 [install.windows]
 type = "exe"
